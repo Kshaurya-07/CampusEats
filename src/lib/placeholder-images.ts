@@ -1,7 +1,9 @@
 /**
- * Centralized registry of placeholder food and lifestyle images.
- * Currently uses high-resolution photography from the Hotbite reference design.
- * 
+ * Centralized registry of food and lifestyle images.
+ * Menu photos are real photographs of the dish each card names,
+ * verified against the menu item (Nov 2026 fix: the old Hotbite
+ * reference photos showed wrong dishes, portraits, and burgers).
+ *
  * TODO: Replace these with genuine photos of VIT-AP Food Street outlets, stalls, and campus meals.
  */
 
@@ -17,29 +19,29 @@ export const PLACEHOLDER_IMAGES = {
   howItWorks2: "/images/how-it-works/step-2-schedule.jpg",
   howItWorks3: "/images/how-it-works/step-3-enjoy.jpg",
 
-  // Outlets Menu - Meals
-  mealBiryani: "/images/piNusGg3XKXJbn5EebJAyFTYDQ4.jpg", // TODO: replace with Food Street Biryani photo
-  mealFriedRice: "/images/PYYQLxz8aKQkxkOtJeiWVKpGpH4.jpg", // TODO: replace with Food Street Fried Rice photo
-  mealThali: "/images/u3HpZKSJznPFRkLgZQ4LeKIO63w.jpg", // TODO: replace with North/South Indian Thali photo
-  mealRollWrap: "/images/knoigUnB8kFmjXWJfmICYOM8fZQ.jpg", // TODO: replace with Frankie / Kathi Roll photo
-  mealNoodles: "/images/0nQjBQgHDwrGahFLvgnZzDXc13c.jpg", // TODO: replace with Hakka Noodles photo
-  mealDosa: "/images/0TBweQ5D8CcJTnc0Aklj4F2wiw4.jpg", // TODO: replace with Ghee Roast Dosa photo
+  // Outlets Menu - Meals (real dish photos, verified Nov 2026)
+  mealBiryani: "https://masaladiaries.com/wp-content/uploads/2024/12/Hyderabadi-chicken-biryani.jpg",
+  mealFriedRice: "https://www.whiskaffair.com/wp-content/uploads/2021/11/Paneer-Fried-Rice-2-3-600x800.jpg",
+  mealThali: "https://uploads-blog.icook.network/2016/08/India-thali.jpg",
+  mealRollWrap: "https://b.zmtcdn.com/data/pictures/chains/8/4088/d9e4607f47e38acf4135c996485c156c.jpg?output-format=webp&fit=around|750:500&crop=750:500;*,*",
+  mealNoodles: "https://cookwithrenu.com/wp-content/uploads/2021/11/Vegetarian-Hakka-Noodles_Featured-Image-720x720.jpg",
+  mealDosa: "https://images.slurrp.com/webstories/wp-content/uploads/2023/10/17193625/Masala-Dosa-1536x1025.jpg",
 
-  // Outlets Menu - Snacks
-  snackSamosaChaat: "/images/Tt3avsPTOxAetj124Jm2FFlEu8.jpg", // TODO: replace with Samosa Chaat photo
-  snackPaneerTikka: "/images/uA3w6HHYZ1rv5EzUtO4ORXDGOrA.jpg", // TODO: replace with Paneer Tikka photo
-  snackSandwich: "/images/v2ffRLwLl70iyw8BVkVby6AK14.jpg", // TODO: replace with Grilled Cheese Sandwich photo
-  snackFries: "/images/6WI1i9YbiHxdo64fRh0Gg2DZCI.jpg", // TODO: replace with Peri Peri Fries photo
-  snackMomos: "/images/NoLuJkuDqGbnRFDhmQ1VfxHj4Vs.jpg", // TODO: replace with Steamed Momos photo
-  snackMaggi: "/images/4AZcEf8BpmzinX5vu6FauiqiA.jpg", // TODO: replace with Cheese Maggi photo
+  // Outlets Menu - Snacks (real dish photos, verified Nov 2026)
+  snackSamosaChaat: "https://www.cookwithmanali.com/wp-content/uploads/2019/09/Samosa-Chaat.jpg",
+  snackPaneerTikka: "https://www.zoopindia.com/blog/wp-content/uploads/2023/01/paneer-tikka-for-blog-e1788720091676.webp",
+  snackSandwich: "https://cdn.loveandlemons.com/wp-content/uploads/opengraph/2023/01/grilled-cheese-sandwich.jpg",
+  snackFries: "https://b.zmtcdn.com/data/dish_photos/1a2/61aef9494e1f6b9fa804b406af30e1a2.jpeg",
+  snackMomos: "https://www.everesthikes.com/wp-content/uploads/2021/01/steamed-chicken-momos-1024x776.jpg",
+  snackMaggi: "https://b.zmtcdn.com/data/dish_photos/0d7/bea97f3a87cd27dc7cd37440062790d7.jpeg",
 
-  // Outlets Menu - Beverages
-  drinkChai: "/images/R5xI44CwryzYRtHrxQj4eB1U3o.jpg", // TODO: replace with Kulhad Chai / Ginger Tea photo
-  drinkColdCoffee: "/images/mjMoPdTZWeCxi4NsthBWw4G4p4.jpg", // TODO: replace with Cold Coffee Thickshake photo
-  drinkLassi: "/images/sSvlQ7qafL9KNcwuuErGhJad12s.jpg", // TODO: replace with Mango Lassi photo
-  drinkMojito: "/images/oIRNotMvxkjGDNxjuQKhq3BjvI.jpg", // TODO: replace with Mint Lime / Mojito photo
-  drinkFreshJuice: "/images/e6fSn4XfAGrIkbp9wMtRxA5uKZc.jpg", // TODO: replace with Fresh Watermelon Juice photo
-  drinkBadamMilk: "/images/mjMoPdTZWeCxi4NsthBWw4G4p4.jpg", // TODO: replace with Kesar Badam Milk photo
+  // Outlets Menu - Beverages (real dish photos, verified Nov 2026)
+  drinkChai: "https://res.cloudinary.com/dm3ejsh9h/image/upload/v1785410808/gstore/344d5ec3-c922-4f67-8b7f-fb3a5cc21359/ai/vcfqjnsd4talxcbjlbit.jpg",
+  drinkColdCoffee: "https://cloverstatic.com/menu-assets/items/33WYE44A2RW6C.jpeg?v=1780953778242",
+  drinkLassi: "https://www.loveandotherspices.com/wp-content/uploads/2023/07/mango-lassi-recipe-featured.jpg",
+  drinkMojito: "https://cdn.twistandtoast.com/uploads/2024/01/A_Virgin-Mojito-Feature_2.jpg",
+  drinkFreshJuice: "https://www.pureearete.com/wp-content/uploads/2022/03/watermelon.jpg?id=3981",
+  drinkBadamMilk: "https://www.whiskaffair.com/wp-content/uploads/2018/11/Badam-Milk-2-1.jpg",
 
   // Decorative Stickers & Icons
   stickerPizza: "/images/0MjnifOzngGGFmifJdxV8b65PBc.png",
