@@ -2,6 +2,8 @@
 
 Campus food delivery for VIT-AP students, connecting students, campus food outlets, and student delivery partners in one place.
 
+**Live site:** https://campus-eats-plum.vercel.app
+
 ## Table of Contents
 
 - [Overview](#overview)
@@ -38,6 +40,7 @@ CampusEats is an independent student venture and is not officially affiliated wi
 ### For students
 
 - Browse campus outlets with open, busy, and closed status
+- Browse menus with real photos of each dish
 - Pre-book a pickup or delivery time slot between classes
 - Choose counter pickup or delivery to a hostel block
 - Join the waitlist with a VIT-AP email or phone number
