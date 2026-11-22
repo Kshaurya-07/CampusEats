@@ -26,6 +26,8 @@ CampusEats is a campus-specific food delivery platform for VIT-AP students (unde
 
 This repository contains the CampusEats launch website: the public landing page, waitlist forms for students, outlets, and delivery partners, and the brand and design foundation for the upcoming app.
 
+Until partner onboarding, the outlet and menu listings on the live site are sample campus offerings — the dish photos are real, but prices and availability will come from the onboarded outlets.
+
 | Item | Detail |
 | --- | --- |
 | Audience | VIT-AP students, campus food outlets, student delivery partners |
@@ -95,11 +97,12 @@ Recent fixes include missing Tailwind utilities, a SmoothScroll requestAnimation
 
 | Layer | Technology |
 | --- | --- |
-| Framework | Next.js (App Router) |
+| Framework | Next.js 14 (App Router) |
 | Language | TypeScript |
-| Styling | Tailwind CSS |
-| Animation | Framer Motion — reveals, carousels, modals, and the 3D effects (Hero3D, CursorGlow, ScrollProgress3D, ScrollReveal3D) |
-| Smooth scroll | Lenis |
+| Styling | Tailwind CSS 3 |
+| Animation | Framer Motion 11 — reveals, carousels, modals, and the 3D effects (Hero3D, CursorGlow, ScrollProgress3D, ScrollReveal3D) |
+| Smooth scroll | Lenis 1 |
+| Icons | lucide-react |
 | Fonts | Londrina Solid, Andika, Inter, Archivo Black |
 | Quality | ESLint, Prettier |
 
@@ -200,7 +203,7 @@ These are illustrative estimates, not a guarantee of income. Actual earnings dep
 | Phase | Focus | Status |
 | --- | --- | --- |
 | Now | Pilot with selected outlets, launch website and waitlist, MVP by January 2027 | In progress |
-| Next | Loyalty program, introductory offers, more outlets | Planned |
+| Next | Loyalty program and meal subscriptions, introductory offers, more outlets and nighttime canteens, live order tracking with SMS/WhatsApp alerts | Planned — post-launch, Q2 2027 |
 | Later | Faculty and staff, events and bulk orders, everyday essentials and stationery | Planned |
 
 ## Contributing
