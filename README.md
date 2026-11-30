@@ -28,6 +28,8 @@ This repository contains the CampusEats launch website: the public landing page,
 
 Until partner onboarding, the outlet and menu listings on the live site are sample campus offerings — the dish photos are real, but prices and availability will come from the onboarded outlets.
 
+Pilot validation: on-ground trials with selected Food Street stalls verified slot scheduling, reduced counter rush, and accurate order handoffs.
+
 | Item | Detail |
 | --- | --- |
 | Audience | VIT-AP students, campus food outlets, student delivery partners |
@@ -85,8 +87,6 @@ The effects adapt to the device:
 
 The effects are disabled on touch devices and respect reduced-motion preferences.
 
-Recent fixes include missing Tailwind utilities, a SmoothScroll requestAnimationFrame leak, Escape-to-close behaviour for modals, and form label links.
-
 ## How It Works
 
 1. **Explore** — Browse live menus from Food Street stalls.
@@ -142,7 +142,6 @@ src/
 git clone https://github.com/Kshaurya-07/CampusEats.git
 cd CampusEats
 npm install
-cp .env.example .env.local
 npm run dev
 ```
 
@@ -156,7 +155,7 @@ Open the application in your browser and follow the terminal output for the loca
 | `npm run build` | Create a production build |
 | `npm run start` | Serve the production build |
 | `npm run lint` | Run ESLint |
-| `npx tsc --noEmit` | Type-check the project |
+| `npm run type-check` | Type-check the project |
 
 ## Configuration
 
@@ -164,7 +163,7 @@ Brand, contact details, and feature flags are centralised in the brand constants
 
 Key settings to review before launch include the brand name and tagline, contact email, launch label, and social links. Placeholder contact details, including any placeholder WhatsApp link, should be replaced with real, approved details before launch.
 
-Environment variables are documented in `.env.example`. The public site URL is used for the sitemap, Open Graph, and canonical links.
+This repository ships no `.env.example` file. The public site URL is used for the sitemap, Open Graph, and canonical links.
 
 ## Waitlist API
 
@@ -184,11 +183,14 @@ Example request body:
 
 | Field | Type | Rules |
 | --- | --- | --- |
-| `name` | string | Required |
+| `name` | string | Required, at least 2 characters |
 | `contact` | string | Required, a valid email or a 10-digit phone number |
 | `role` | enum | `student`, `outlet`, or `delivery` |
+| `blockOrOutlet` | string | Optional, hostel block (students) or outlet name (outlets) |
 
-A successful registration returns a 201 response. Validation failures return 400, and server errors return 500.
+A successful registration returns a 201 response with the registrant's waitlist number. Validation failures return 400, and server errors return 500. A registration is only reported as successful once the record has actually been saved.
+
+**`GET /api/waitlist`** — returns the number of waitlist registrations so far.
 
 Note: the default storage is a local JSON file, which is suitable for development only. Serverless platforms do not reliably keep local files between requests, so a real data store should be connected before launch.
 
