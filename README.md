@@ -89,7 +89,7 @@ The effects are disabled on touch devices and respect reduced-motion preferences
 
 ## How It Works
 
-1. **Explore** — Browse live menus from Food Street stalls.
+1. **Explore** — Browse menus from Food Street stalls. Listings are sample offerings until partner onboarding in January 2027.
 2. **Schedule** — Lock in a delivery or pickup window in advance.
 3. **Enjoy** — Collect a packed meal without waiting, or have a student partner deliver it.
 
@@ -196,7 +196,7 @@ Note: the default storage is a local JSON file, which is suitable for developmen
 
 ## Delivery Partner Earnings
 
-Delivery partners earn ₹5–10 per delivery. The on-site calculator estimates income from that range and the number of deliveries per day.
+Delivery partners earn ₹5–10 per delivery. The on-site calculator estimates income from that range and the number of deliveries per day — for example, 6 deliveries a day works out to an estimated ₹650–₹1,299 a month (about ₹150–₹300 a week) at an average of ₹7.50 per delivery.
 
 These are illustrative estimates, not a guarantee of income. Actual earnings depend on order volume and availability.
 
@@ -204,7 +204,7 @@ These are illustrative estimates, not a guarantee of income. Actual earnings dep
 
 | Phase | Focus | Status |
 | --- | --- | --- |
-| Now | Pilot with selected outlets, launch website and waitlist, MVP by January 2027 | In progress |
+| Now | Pilot with 5–10 selected outlets, launch website and waitlist, MVP by January 2027 — pilot target: 200 orders a day | In progress |
 | Next | Loyalty program and meal subscriptions, introductory offers, more outlets and nighttime canteens, live order tracking with SMS/WhatsApp alerts | Planned — post-launch, Q2 2027 |
 | Later | Faculty and staff, events and bulk orders, everyday essentials and stationery | Planned |
 
