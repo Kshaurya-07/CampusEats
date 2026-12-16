@@ -98,8 +98,9 @@ The effects are disabled on touch devices and respect reduced-motion preferences
 | Layer | Technology |
 | --- | --- |
 | Framework | Next.js 14 (App Router) |
-| Language | TypeScript |
-| Styling | Tailwind CSS 3 |
+| Language | TypeScript 5 |
+| UI library | React 18 |
+| Styling | Tailwind CSS 3.4 |
 | Animation | Framer Motion 11 — reveals, carousels, modals, and the 3D effects (Hero3D, CursorGlow, ScrollProgress3D, ScrollReveal3D) |
 | Smooth scroll | Lenis 1 |
 | Icons | lucide-react |
@@ -125,6 +126,7 @@ src/
 │   └── sections/
 ├── constants/
 ├── data/
+├── hooks/
 └── lib/
 ```
 
